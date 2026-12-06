@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+.venv
+browser-profile/
+__pycache__/

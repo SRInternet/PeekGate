@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+urllib3[socks]
+playwright
+trafilatura
+beautifulsoup4
+python-dotenv
+watchfiles
